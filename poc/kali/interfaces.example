@@ -1,0 +1,11 @@
+# Ejemplo /etc/network/interfaces en Kali.
+# Ajuste eth0 al nombre real de la interfaz conectada a Alpine.
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet static
+    address 172.20.90.2
+    netmask 255.255.255.0
+    gateway 172.20.90.1
+    dns-nameservers 1.1.1.1 9.9.9.9
